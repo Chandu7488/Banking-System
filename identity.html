@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Identity & Address Proof</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <style>
+        body {
+            background-color: #f5f5f5;
+        }
+        .form-container {
+            max-width: 900px;
+            margin: 50px auto;
+            background-color: #fff;
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .step-indicator {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+        .step-indicator .step {
+            padding: 5px 20px;
+            cursor: pointer;
+            border-bottom: 2px solid transparent;
+            font-weight: 500;
+        }
+        .step-indicator .step.active {
+            border-bottom-color: #fce300;
+        }
+        .upload-box {
+            border: 2px dashed #ccc;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            background-color: #fafafa;
+        }
+        .upload-box:hover {
+            background-color: #f0f0f0;
+        }
+        .hidden-file-input {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <div class="step-indicator">
+                <div class="step active"><a href="identity.html" style="text-decoration: none; color: black;">Id Proof</a></div>
+                <div class="step"><a href="addres.html" style="text-decoration: none; color: black;">Address Proof</a></div>
+            </div>
+
+            <div>
+                <h4 class="mb-4">Upload your Identity Proof</h4>
+                <p class="text-muted">Passports and driving licenses are accepted</p>
+
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label for="idNumber" class="form-label">Id Number</label>
+                            <input type="text" class="form-control" id="idNumber" placeholder="Enter Id Number">
+                        </div>
+                        <div class="mb-3">
+                            <label for="idType" class="form-label">Id Type</label>
+                            <select class="form-select" id="idType">
+                                <option selected>Select Id Type</option>
+                                <option value="1">Passport</option>
+                                <option value="2">Driver's License</option>
+                            </select>
+                        </div>
+                        <div class="mb-3">
+                            <label for="issueDate" class="form-label">Issue Date</label>
+                            <input type="date" class="form-control" id="issueDate">
+                        </div>
+                        <div class="mb-3">
+                            <label for="expiryDate" class="form-label">Expiry Date</label>
+                            <input type="date" class="form-control" id="expiryDate">
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="mb-3">
+                            <label class="form-label">ID Front</label>
+                            <label for="idFrontFile" class="upload-box d-block">
+                                <i class="fas fa-cloud-upload-alt fa-2x text-muted"></i>
+                                <div>Browse Files</div>
+                                <small class="text-muted">Drag and drop files here</small>
+                            </label>
+                            <input type="file" class="hidden-file-input" id="idFrontFile">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">ID Back</label>
+                            <label for="idBackFile" class="upload-box d-block">
+                                <i class="fas fa-cloud-upload-alt fa-2x text-muted"></i>
+                                <div>Browse Files</div>
+                                <small class="text-muted">Drag and drop files here</small>
+                            </label>
+                            <input type="file" class="hidden-file-input" id="idBackFile">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="d-grid mt-4">
+                <button type="submit" class="btn btn-dark btn-lg"> <a href="index.html" style="text-decoration: none; color: greenyellow;text-align: center;">Continue</a></button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
